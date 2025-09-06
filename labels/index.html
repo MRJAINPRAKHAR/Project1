@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms - lets learn</title>
+</head>
+
+<body>
+    <h1>Details for Jobs</h1><br>
+    <form action="post">
+        <div><label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" autofocus>
+        </div>
+        <div>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male" </input>
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="Female" </input>
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+        </div>
+        <div>
+            <label for="Desgination">Designation:</label>
+            <input type="text" id="Desgination" name="Desgination">
+        </div>
+        <div>
+            <input type="checkbox" id="check" name="check">
+            <label for="check">I agree to the terms and conditions</label>
+        </div>
+        <div>
+            <label for="about">About Yourself:</label><br>
+            <textarea name="about" id="about" cols="30" rows="2" placeholder="About Yourself"></textarea>
+        </div>
+        <div>
+            <select name="job" id="job">
+                <option value="Full stack Developer">Full stack Developer</option>
+                <option value="Front end Developer">Front end Developer</option>
+                <option value="Back end Developer">Back end Developer</option>
+                <option value="Data Scientist">Data Scientist</option>
+                <option value="Data Analyst">Data Analyst</option>
+        </div>
+        <br>
+        <div>
+            <input type="submit" value="Submit">
+        </div>
+
+    </form>
+
+</body>
+
+</html>

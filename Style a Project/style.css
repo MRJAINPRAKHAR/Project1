@@ -1,0 +1,107 @@
+header{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(0, 0, 0);
+    padding: 10px 0;
+    margin-bottom: 20px;
+    
+}
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;    
+    font-weight: bold;
+    
+}
+h2{
+    color: rgb(200, 0, 255);
+    text-align: center;
+}
+p{
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+ul{
+    font-size: 20px;
+    list-style-type: circle;
+    margin: 10px 20px;
+    padding: 0;
+}
+ol{
+    font-size: 15px;
+    list-style-type: none;
+    margin: 10px 20px;
+    padding: 0;
+}
+a {
+    color: rgb(35, 35, 49);
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 10px;
+    text-align:middle;
+}
+footer{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: gray;
+}
+.certificates h1 {
+  font-size: 14pt;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.cert-row {
+  display: flex;
+  flex-wrap: wrap;       /* allows wrapping to next line */
+  gap: 20px;             /* space between items */
+}
+
+.cert-item {
+  flex: 0 0 49%;         /* two items per row */
+  font-size: 15pt;
+  background-color: #f9f9f9;
+  padding: 6px 10px;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.cert-item ul{
+    list-style-type: none;
+    padding: 0;
+    font-size: medium;
+    margin: 0;
+}
+.contact {
+  text-align: center;         
+  margin-top: 30px;
+}
+
+.contact h1 {
+  font-size: 14pt;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Unified social links container */
+.social-links {
+  display: flex;              
+  justify-content: center;    
+  align-items: center;
+  gap: 20px;                  
+}
+
+/* Unified logo style */
+.social-links img {
+  width: 32px;                
+  height: 32px;
+  object-fit: contain;        /* keeps proportions */
+  transition: transform 0.2s; 
+}
+
+.social-links img:hover {
+  transform: scale(1.2);      }
